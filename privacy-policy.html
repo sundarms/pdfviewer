@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — PDF Viewer</title>
+  <style>
+    :root {
+      --primary: #3949ab;
+      --bg: #f6f8fc;
+      --card: #ffffff;
+      --text: #1f2430;
+      --muted: #5a6275;
+      --border: #dfe4f0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      background: var(--primary);
+      color: #fff;
+      padding: 28px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0 0 6px;
+      font-size: 1.8rem;
+    }
+    header p {
+      margin: 0;
+      opacity: 0.9;
+      font-size: 0.95rem;
+    }
+    main {
+      max-width: 780px;
+      margin: 24px auto 48px;
+      padding: 0 16px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      margin-bottom: 16px;
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 1.18rem;
+      color: var(--primary);
+    }
+    p, li { font-size: 0.97rem; }
+    ul { margin: 8px 0 0; padding-left: 20px; }
+    .note {
+      background: #eef2ff;
+      border-left: 4px solid var(--primary);
+      padding: 12px 14px;
+      border-radius: 6px;
+      margin-top: 10px;
+      font-size: 0.94rem;
+    }
+    code {
+      background: #eef1f7;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.9em;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      padding: 0 16px 36px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Privacy Policy</h1>
+    <p><strong>PDF Viewer</strong> (<code>com.sundara.apps.pdfviewer</code>) &bull; Effective Date: December 29, 2026</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>1. Who We Are</h2>
+      <p>
+        This Privacy Policy explains how <strong>Sundara</strong> ("we", "us", or "our") handles
+        information in the <strong>PDF Viewer</strong> mobile application
+        (package ID: <code>com.sundara.apps.pdfviewer</code>).
+      </p>
+      <p>
+        <strong>Contact email:</strong>
+        <a href="mailto:sundara.apps@gmail.com">sundara.apps@gmail.com</a>
+      </p>
+      <div class="note">
+        <strong>Summary:</strong> PDF Viewer processes your PDF documents locally on your device.
+        We do not require an account, we do not operate servers that store your PDFs, and we do not
+        sell your data.
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>2. Information We Access and Process Locally</h2>
+      <p>All document operations happen directly on your device:</p>
+      <ul>
+        <li>
+          <strong>PDF Files You Choose:</strong> When you open, search, fill, organize, merge, or
+          sign a PDF, the app reads only the file you select. Original files are never overwritten;
+          changes are always saved to a new copy you choose where to store.
+        </li>
+        <li>
+          <strong>"Open With" Temporary Cache:</strong> On Android, when you open a PDF from
+          another app, PDF Viewer makes a temporary read-only copy inside the app's private cache
+          so the original file stays untouched. Old cached copies are automatically deleted (keeping
+          at most 5 recent files and removing files older than 24 hours).
+        </li>
+        <li>
+          <strong>Saved Drawn Signature (Optional):</strong> If you choose "Save &amp; use" after
+          drawing a signature, only that transparent signature image (PNG) is stored privately on
+          your device inside the app's internal storage. You can delete it anytime inside the app.
+        </li>
+        <li>
+          <strong>Digital Certificates &amp; Passwords:</strong> When you use Certify &amp; Sign,
+          your <code>.pfx</code> / <code>.p12</code> certificate file and password are used
+          strictly in memory for that single signing action and are never saved, uploaded, or logged.
+        </li>
+        <li>
+          <strong>On-Device OCR Images:</strong> When you run OCR text search, pages are rendered
+          temporarily as PNG images in the app's temp folder for on-device recognition and deleted
+          immediately after each page finishes (and any leftover files from an interrupted scan are
+          cleaned up on the next scan).
+        </li>
+      </ul>
+      <div class="note">
+        <strong>Visual Cover Note:</strong> The Cover / Whiteout tool places a visual box on top of
+        a PDF page to help fix forms; it does not permanently erase underlying text bytes from the PDF.
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>3. Data Collected or Shared by Third-Party SDKs</h2>
+      <p>
+        We do not collect personal documents, PDF text, signatures, certificates, or passwords, and
+        we do not sell or share personal data for advertising.
+      </p>
+      <p>
+        The app includes the following third-party component:
+      </p>
+      <ul>
+        <li>
+          <strong>Google ML Kit Text Recognition (on-device):</strong> Used to recognize text in
+          scanned PDFs locally on your device. Your PDF files and recognized text are not sent to
+          our servers. Per Google's ML Kit terms, the ML Kit SDK / Google Play services may
+          transmit limited basic technical diagnostics and performance telemetry (such as device/OS
+          metadata and SDK usage metrics) to Google. See
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a>
+          and
+          <a href="https://developers.google.com/ml-kit/terms" target="_blank" rel="noopener noreferrer">ML Kit Terms</a>.
+        </li>
+      </ul>
+      <p>
+        The app currently displays no third-party advertisements and contains no user analytics
+        accounts or login system.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>4. Permissions Used</h2>
+      <ul>
+        <li>
+          <strong>File Picker / Document Access:</strong> Used only when you actively select a PDF
+          file, certificate file, or destination folder to save a new copy.
+        </li>
+        <li>
+          <strong>Network Access (<code>INTERNET</code> / <code>ACCESS_NETWORK_STATE</code>):</strong>
+          Declared by bundled platform/ML Kit dependencies (for example, SDK diagnostics or model
+          services). Our app code itself does not upload your PDFs or communicate with any developer
+          server.
+        </li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>5. Security</h2>
+      <ul>
+        <li>Android cloud/device backups are disabled (<code>android:allowBackup="false"</code>) so private app data such as a saved drawn signature stays on your device.</li>
+        <li>Incoming PDF intents are validated for allowed schemes, sanitized filenames, PDF header (<code>%PDF-</code>), and a maximum file size limit (150 MB).</li>
+        <li>Passwords and signing certificates are never written to disk and the password input is cleared when the signing dialog closes.</li>
+        <li>Original PDF documents are never modified in place.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>6. Data Retention and Deletion</h2>
+      <p>
+        Because PDF Viewer does not create accounts or store data on our servers, all app data is
+        stored locally under your control:
+      </p>
+      <ul>
+        <li><strong>Delete saved signature:</strong> Open any PDF &rarr; tap <strong>Sign</strong> &rarr; tap <strong>Delete saved signature</strong>.</li>
+        <li><strong>Delete temporary cache:</strong> Android Settings &rarr; Apps &rarr; <strong>PDF Viewer</strong> &rarr; Storage &rarr; <strong>Clear cache</strong>.</li>
+        <li><strong>Delete all app data:</strong> Clear app storage or uninstall <strong>PDF Viewer</strong> from your device.</li>
+        <li><strong>Saved PDF copies:</strong> Managed directly by you in your device's Files / Downloads folder.</li>
+      </ul>
+      <p>
+        If you have any questions about data deletion or privacy, contact us at
+        <a href="mailto:sundara.apps@gmail.com">sundara.apps@gmail.com</a>.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>7. Children's Privacy</h2>
+      <p>
+        PDF Viewer is a general-purpose utility app and does not knowingly collect personal
+        information from children under 13 (or the applicable age of digital consent in your
+        country).
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>8. Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy if we add new features (for example, additional OCR
+        languages or optional advertisements). Any changes will be posted on this page with an
+        updated effective date.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 Sundara &bull; PDF Viewer (<code>com.sundara.apps.pdfviewer</code>)
+  </footer>
+</body>
+</html>
